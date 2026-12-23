@@ -7,13 +7,13 @@
     <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Fawaz+Khan!;" />
 </h1>
 
-<h3 align="center">A Curious Final Year Student from Dayananda Sagar University</h3>
+<h3 align="center">A Curious AI Engineer from Dayananda Sagar University</h3>
 
 <br/>
 <img align="right" src = "https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Developer.gif">
 <div align="left">
  
- 🔭 Education: I’m currently doing my bachelors in **Computer Science**
+ 🔭 Education: I’m finished with my bachelors in **Computer Science**
  
  🌱 Learning: I’m currently working on my **Developing my skills in Agentic AI**
 
